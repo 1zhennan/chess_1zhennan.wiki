@@ -1,28 +1,49 @@
 Welcome to the chess_1zhennan wiki!
+程序使用说明书
+国际象棋
+
+目录
+
+1. 基本信息	……2
+2. 配置环境	……2
+3. 运行程序	……2
+3.1 启动程序	……3
+3.2 开始游戏	……3
+3.3 对局	……3
+4. 注意事项	……6
+
+
+
+
+
+
+
+
+
+ 
 1. 基本信息
-本程序主要实现国际象棋有关功能。
-本程序的编程语言为C语言。
-本程序的编译环境为Visual Studio 2022。
-为更好地进行图形编程，本程序使用了图形编程工具EasyX, 版本为EasyX_20220116。
+	本程序主要实现国际象棋有关功能。
+	本程序的编程语言为C语言。
+	本程序的编译环境为Visual Studio 2022。
+	为更好地进行图形编程，本程序使用了图形编程工具EasyX, 版本为EasyX_20220116。
 
 2. 配置环境
-1. 下载并安装Visual Studio 2022
-2. 下载并安装EasyX_20220116
+	1. 下载并安装Visual Studio 2022
+	2. 下载并安装EasyX_20220116
 
 3. 运行程序
 
-![image](https://user-images.githubusercontent.com/104425678/170871551-22f54492-7750-4e11-9ece-45f539c63fca.png)
  
 程序流程图
  
-3.1 启动程序
+	3.1 启动程序
 打开文件chess_1zhennan\chess_1zhennan.sln, 使用本地windows调试器等调试程序，或者按键Ctrl + F5开始执行程序；
 也可以直接打开文件：chess_1zhennan\x64\Debug\chess_1zhennan.exe启动程序。
 
 3.2 开始游戏
-点击“PLAY”即可开始游戏；
-点击“EXIT”可以退出游戏；
-点击“info”图标可以查看程序相关信息。
+	点击“PLAY”即可开始游戏；
+	点击“EXIT”可以退出游戏；
+	点击“info”图标可以查看程序相关信息。
 
 3.3 对局
 游戏开始，白方先行。白方点击任意一个白色棋子，棋盘上会有绿色圆圈表示该白色棋子可移动的棋盘格的位置。白方点击任意一个标有绿色圆圈的棋盘格，即可将该白色棋子移动到所点击的棋盘格。若白方未点击标有绿色圆圈的棋盘格，则该白色棋子无法移动。白方需要再次点击任意一个白色棋子，重复上述过程。
@@ -55,8 +76,8 @@ Welcome to the chess_1zhennan wiki!
 游戏结束
 
 4. 注意事项
-1. 运行本程序前请先事先安装Easyx;
+	1. 运行本程序前请先事先安装Easyx;
 2. 本程序无悔棋功能，棋子每一步移动均不可逆；
-3. 任何问题可发邮件至：[wanzn21@mails.tsinghua.edu.cn](mailto:wanzn21@mails.tsinghua.edu.cn)。
+	3. 任何问题可发邮件至：[wanzn21@mails.tsinghua.edu.cn](mailto:wanzn21@mails.tsinghua.edu.cn)。
 
 ——END——
